@@ -1,0 +1,7 @@
+[
+  { "caso": "primer producto", "id": 1, "status": 200, "title": "Essence Mascara Lash Princess" },
+  { "caso": "producto del medio", "id": 100, "status": 200, "title": "Apple Airpods" },
+  { "caso": "último producto", "id": 194, "status": 200, "title": "Women's Wrist Watch" },
+  { "caso": "después del último", "id": 195, "status": 404 },
+  { "caso": "id cero", "id": 0, "status": 404 }
+]

@@ -1,0 +1,28 @@
+
+[
+  {
+    "id": 1,
+    "exists": true,
+    "status": 200
+  },
+  {
+    "id": 2,
+    "exists": true,
+    "status": 200
+  },
+  {
+    "id": 50,
+    "exists": true,
+    "status": 200
+  },
+  {
+    "id": 51,
+    "exists": false,
+    "status": 404
+  },
+  {
+    "id": 9999,
+    "exists": false,
+    "status": 404
+  }
+]

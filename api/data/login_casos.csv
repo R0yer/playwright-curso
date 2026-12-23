@@ -1,0 +1,7 @@
+caso,username,password,expiresInMins,status,mensaje
+Login válido,emilys,emilyspass,30,200,
+Clave incorrecta,emilys,incorrecta,30,400,Invalid credentials
+Sin clave,emilys,,30,400,Username and password required
+Frontera: 1 minuto,emilys,emilyspass,1,200,
+Frontera: 43200 minutos,emilys,emilyspass,43200,200,
+Fuera de rango: 43201,emilys,emilyspass,43201,500,Maximum access token expire time can be 43200 minutes
