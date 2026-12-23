@@ -6,3 +6,9 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+
+# Datos sensibles y archivos generados
+.env
+session/
+descargas/
